@@ -1,0 +1,12 @@
+data:
+  raw: "data/raw/clinical_data.csv"
+  processed: "data/processed/clinical_processed.csv"
+  gsva: "data/raw/gsva_res.csv"
+  
+results:
+  figures: "results/figures/"
+  tables: "results/tables/"
+  embeddings: "results/embeddings/"
+  
+saved_models:
+  embedding_model: "results/embeddings/all-mpnet-base-v2"

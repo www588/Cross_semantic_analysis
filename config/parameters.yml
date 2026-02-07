@@ -1,0 +1,49 @@
+scoring:
+  reference_ranges:
+    APTT:
+      lower: 25.1
+      upper: 36.5
+    PT:
+      lower: 9.4
+      upper: 12.5
+    TT:
+      lower: 10.3
+      upper: 16.6
+    PLT:
+      lower: 125
+      upper: 350
+    Fib:
+      lower: 2.0
+      upper: 4.8
+    TAT:
+      upper: 4.0
+    PIC:
+      upper: 0.8
+    t-PAIC:
+      upper: 17.1
+    TM:
+      lower: 3.8
+      upper: 13.3
+    DD:
+      upper: 0.5
+  
+trajectory:
+  min_measurements: 3
+  max_step_delta: 1.0
+  total_delta_limit: 3.0
+  
+embedding:
+  model_name: "sentence-transformers/all-mpnet-base-v2"
+  max_sequence_length: 512
+  batch_size: 32
+  
+dr_learner:
+  n_estimators: 100
+  max_depth: 10
+  random_state: 42
+  n_jobs: -1
+  
+visualization:
+  style: "nature"
+  dpi: 600
+  color_palette: "Set2"
